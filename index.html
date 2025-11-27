@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>MIMIA - Compañía Teatral</title>
+  <meta name="description" content="Compañía teatral MIMIA — próximas funciones y contacto" />
+  <style>
+    :root{--bg:#0f0f12;--card:#121217;--accent:#e03a3a;--muted:#bdbdbd;color-scheme:dark}
+    body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,"Helvetica Neue",Arial;background:linear-gradient(180deg,#0b0b0d,#0f1220);color:#fff;line-height:1.5}
+    header{display:flex;justify-content:space-between;align-items:center;padding:18px 20px;max-width:1000px;margin:0 auto}
+    .brand{font-weight:700;letter-spacing:1px}
+    nav a{color:var(--muted);text-decoration:none;margin-left:18px}
+    .hero{max-width:1000px;margin:28px auto;padding:28px;background:linear-gradient(180deg,rgba(255,255,255,0.02),transparent);border-radius:12px;display:grid;grid-template-columns:1fr;gap:18px}
+    .hero h1{margin:0;font-size:clamp(1.4rem,4vw,2.4rem)}
+    .cta{display:inline-block;margin-top:8px;padding:10px 16px;background:var(--accent);color:#fff;border-radius:8px;text-decoration:none}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;margin-top:12px}
+    .card{background:var(--card);padding:16px;border-radius:10px}
+    footer{max-width:1000px;margin:28px auto;padding:12px 20px;color:var(--muted);font-size:0.9rem;text-align:center}
+    @media(min-width:700px){ .hero{grid-template-columns:1fr 320px} }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="brand">MIMIA</div>
+    <nav>
+      <a href="#about">Sobre</a>
+      <a href="#shows">Funciones</a>
+      <a href="#contact">Contacto</a>
+    </nav>
+  </header>
+
+  <main class="hero">
+    <section>
+      <h1>Bienvenid@s a la Compañía Teatral MIMIA</h1>
+      <p>Creaciones contemporáneas, montaje íntimo y experiencias en vivo. Próxima temporada: "Voces en movimiento".</p>
+      <a class="cta" href="#shows">Ver próximas funciones</a>
+
+      <div id="about" class="card" style="margin-top:16px">
+        <h3>Sobre MIMIA</h3>
+        <p>Somos una compañía independiente dedicada a explorar el cuerpo, la palabra y el espacio escénico. Fundada en 20XX, producimos obras, talleres y residencias.</p>
+      </div>
+    </section>
+
+    <aside>
+      <div class="card">
+        <h4>Próxima función</h4>
+        <p><strong>"Voces en movimiento"</strong><br>20 de diciembre · Teatro Central · 20:30</p>
+        <a href="#contact" class="cta" style="display:inline-block;margin-top:8px">Reservar entradas</a>
+      </div>
+
+      <div class="card" style="margin-top:12px">
+        <h4>Redes</h4>
+        <p>Síguenos en <a href="#" style="color:var(--accent)">Instagram</a> y <a href="#" style="color:var(--accent)">Facebook</a></p>
+      </div>
+    </aside>
+
+    <section style="grid-column:1/-1;margin-top:8px">
+      <h3 id="shows">Funciones recientes y próximas</h3>
+      <div class="grid">
+        <div class="card"><strong>Voces en movimiento</strong><div style="color:var(--muted);margin-top:6px">Teatro Central · diciembre</div></div>
+        <div class="card"><strong>Siluetas</strong><div style="color:var(--muted);margin-top:6px">Gira 2025</div></div>
+        <div class="card"><strong>Taller: Movimiento y texto</strong><div style="color:var(--muted);margin-top:6px">Inscripciones abiertas</div></div>
+      </div>
+    </section>
+
+    <section id="contact" style="grid-column:1/-1;margin-top:12px" class="card">
+      <h3>Contacto</h3>
+      <p>Email: <a href="mailto:contacto@mimia.com" style="color:var(--accent)">contacto@mimia.com</a></p>
+      <p>Teléfono: +54 9 11 0000 0000</p>
+    </section>
+  </main>
+
+  <footer>
+    © MIMIA — Compañía Teatral · Hecho con ❤️ · <span style="color:var(--muted)">Repositorio: marcelomimia-sys/MIMIA-WEB</span>
+  </footer>
+</body>
+</html>
